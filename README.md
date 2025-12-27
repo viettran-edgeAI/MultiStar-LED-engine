@@ -8,8 +8,7 @@ Dự án này biến một dải LED duy nhất thành một hệ thống nhiề
 ![Sơ đồ lắp đặt](./image.png)
 
 ### Video Demo sản phẩm
-[![Video Demo](https://img.youtube.com/vi/YOUR_VIDEO_ID/0.jpg)](https://youtube.com/shorts/Rc0EueXO4NM)
-*(Thay thế `YOUR_VIDEO_ID` bằng ID video Youtube của bạn)*
+[![Video Demo](https://img.youtube.com/vi/Rc0EueXO4NM/0.jpg)](https://youtube.com/shorts/Rc0EueXO4NM)
 
 ---
 
